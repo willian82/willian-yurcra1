@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Fondo semitransparente oscuro, como el espacio profundo -->
+    <solid android:color="#A6000000" /> <!-- Negro con 65% de opacidad -->
+
+    <!-- Borde con un color cian/neón, como una nebulosa -->
+    <stroke
+        android:width="2dp"
+        android:color="#00BCD4" /> <!-- Un color cian brillante -->
+
+    <!-- Mantenemos las esquinas redondeadas -->
+    <corners android:radius="12dp" />
+
+</shape>
